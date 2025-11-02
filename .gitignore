@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+*.log
+
+# Production
+build/
+dist/
+out/
+
+# Misc
+.DS_Store
+*.pem
+.env*.local
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Next.js
+.next/
+.vercel
+
+# Hardhat
+cache/
+artifacts/
+deployments/
+fhevmTemp/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
