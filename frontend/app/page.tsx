@@ -1,5 +1,9 @@
 import { ScorePlatformDemo } from "@/components/ScorePlatformDemo";
 
+/**
+ * Home page component
+ * Main entry point for the Score Platform application
+ */
 export default function Home() {
   return (
     <main className="">
